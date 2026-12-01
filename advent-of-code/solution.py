@@ -15,7 +15,7 @@ with open ("input.txt","r") as fichier:
             nombres.append(int(elements[0]))
 compteur = Counter(nombres)
 print("compteur:", compteur)
-top_3= compteur.most_common(3)
+top_3= compteur.most_common()[:-4:-1]
 print("top_3:", top_3)
 top_3_nombres = [nombre for nombre , freq in top_3]
 print("top_3_nombres:", top_3_nombres)
